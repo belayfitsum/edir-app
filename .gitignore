@@ -1,0 +1,26 @@
+# Node
+node_modules/
+dist/
+.env
+.env.local
+npm-debug.log
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Dart/Flutter
+build/
+.flutter-plugins
+
+# Docker
+docker-compose.override.yml
+
+# Terraform
+.terraform/
+terraform.tfstate*
+override.tf
+*.tfvars
+
+# VSCode
+.vscode/
